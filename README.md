@@ -59,12 +59,10 @@ I'm an electronics engineer currently developing my skills in **Data Analytics**
 ## Featured Projects
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [JuanP141970/ReleasesPrueba](https://github.com/JuanP141970/ReleasesPrueba)<br>
-2. ⬆️ Pushed undefined commit(s) to [JuanP141970/JuanP141970](https://github.com/JuanP141970/JuanP141970)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 9th, 2026, 8:07:08 AM
+Last Updated: Thursday, December 10th, 2026, 1:50:00 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 ---
 
